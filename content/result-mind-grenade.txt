@@ -1,0 +1,2 @@
+THIS IS WALKING COMPILER : Hello this is first text file
+ Hello this is second text file
