@@ -1,3 +1,4 @@
+const { writeFileSync } = require('fs');
 const http = require('http');
 
 const server = http.createServer((req,res)=>{
@@ -7,6 +8,7 @@ const server = http.createServer((req,res)=>{
   else if(req.url === '/about'){
     //Blocking Code with Nested forloop callback functon
     for(let i = 0; i < 2000; i++){
+        writeFileSync('./content/big.txt', `hello world ${i}\n`, { flag: 'a'})
       for(let j = 0; j < 2000; j++){
         console.log(`${i} ${j}`)
       }
